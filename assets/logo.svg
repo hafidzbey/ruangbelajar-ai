@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" role="img" aria-label="RuangBelajar AI logo">
+  <rect width="720" height="200" rx="28" fill="#3730A3"/>
+  <g transform="translate(18 20)"><path d="M80 44 C64 32 44 30 30 38 V118 C44 110 64 112 80 124 C96 112 116 110 130 118 V38 C116 30 96 32 80 44 Z" fill="#FFFFFF"/><path d="M80 44 V124" stroke="#3730A3" stroke-width="6"/><path d="M118 52 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z" fill="#38BDF8"/></g>
+  <text x="196" y="96" font-family="Inter, 'Plus Jakarta Sans', Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">RuangBelajar AI</text>
+  <text x="198" y="136" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="500" fill="#38BDF8">Materi menumpuk, jadi ruang belajar yang rapi.</text>
+</svg>
